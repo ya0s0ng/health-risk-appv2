@@ -1,0 +1,12 @@
+# 1. 必備：絕對不要把本地套件推上 Render
+node_modules/
+
+# 2. 資料庫排除（Render 部署時，不應該包含本地生成的資料庫）
+*.db
+*.db-journal
+health.db
+
+# 3. 系統與開發工具暫存檔
+.DS_Store
+Thumbs.db
+.vscode/
